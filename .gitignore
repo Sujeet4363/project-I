@@ -1,0 +1,12 @@
+# env / secrets
+.env
+.env.*
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# libreoffice temp files
+.~lock.*
